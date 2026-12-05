@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moom India, in Hinglish (concept by Dhruv Paleja)</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#005330;--g2:#0a6b42;--cream:#f4f1ec;--sand:#d7d2cb;--lilac:#a7a3d3;--plum:#4f3049;--ink:#123b28;--muted:#56695f;--line:#e3ddd4;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.top{background:var(--lilac);color:#1f1b3a;text-align:center;font-size:13px;font-weight:500;padding:9px 12px}
+.hero{padding:54px 0 24px;text-align:center}
+.hero h1{font-size:clamp(32px,5.2vw,60px);line-height:1.04;letter-spacing:-.03em;font-weight:700;margin:0 auto 16px;max-width:920px;color:var(--g)}
+.hero h1 .zero{color:var(--plum)}
+.hero p{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:700px;margin:0 auto}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:26px;align-items:center;padding:30px 0 50px}
+.side{text-align:center}
+.label{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.label.b{background:#efede9;color:#6d6a64}.label.a{background:var(--g);color:#fff}
+.phone{width:300px;max-width:100%;height:620px;margin:0 auto;border-radius:42px;border:10px solid #10140f;overflow:hidden;background:#fff;box-shadow:0 30px 60px -25px rgba(0,60,30,.45)}
+.phone img.shot{width:100%;display:block}
+.cap{font-size:14px;color:var(--muted);margin-top:14px;max-width:300px;margin-inline:auto}
+.arrow{font-size:40px;color:var(--g);font-weight:700}
+.np{height:100%;overflow-y:auto;text-align:left;font-size:13px;scrollbar-width:none}
+.np::-webkit-scrollbar{display:none}
+.np .bar{background:var(--lilac);color:#1f1b3a;font-size:10.5px;text-align:center;padding:6px;font-weight:500}
+.np .nav{display:flex;justify-content:center;padding:11px;border-bottom:1px solid var(--line)}
+.np .nav img{height:18px}
+.np .h{padding:16px 14px 8px;background:var(--cream)}
+.np .pill{display:inline-block;background:#fff;border-radius:999px;font-size:10.5px;font-weight:700;padding:3px 9px;color:var(--g)}
+.np h2{font-size:25px;line-height:1.06;letter-spacing:-.02em;margin:9px 0 7px;color:var(--g)}
+.np p{margin:0 0 9px;color:var(--muted);font-size:12.5px;line-height:1.45}
+.np .prod{width:100%;border-radius:12px;display:block;margin:6px 0;aspect-ratio:1/1;object-fit:cover}
+.np .cta{display:block;background:var(--g);color:#fff;text-align:center;border-radius:6px;padding:11px;font-weight:700;text-decoration:none;font-size:13.5px;margin:8px 0 4px;letter-spacing:.02em}
+.np .cta.ghost{background:#fff;color:var(--g);border:1.5px solid var(--g)}
+.np .small{font-size:10.5px;color:var(--muted);text-align:center}
+.np .chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px}
+.np .chip{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:4px 9px;background:#fff;color:var(--g);font-weight:500}
+.np .q{margin:4px 14px 10px;border-radius:12px;background:var(--g);color:#fff;padding:13px}
+.np .q b{display:block;font-size:15px;margin-bottom:2px}
+.np .q span{font-size:11.5px;opacity:.85}
+.np .rev{margin:10px 14px;border:1px solid var(--line);border-radius:12px;padding:11px;font-size:12px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2.sec{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.025em;line-height:1.1;margin:0 0 10px;color:var(--g)}
+.sub{color:var(--muted);font-size:17px;max-width:720px;margin:0 0 26px}
+.bars{display:grid;gap:10px;max-width:760px}
+.brow{display:grid;grid-template-columns:200px 1fr 44px;gap:12px;align-items:center;font-size:15px}
+.track{background:#f1efea;border-radius:999px;height:16px;overflow:hidden}
+.fill{height:100%;background:#9cc4ae;border-radius:999px}
+.brow.hot .fill{background:var(--g)}
+.brow.zero span:first-child,.brow.zero b{color:#b4235a;font-weight:700}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ad{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.ad .vis{aspect-ratio:9/12;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end}
+.ad .vis .hook{margin:14px;background:#fff;color:var(--g);font-weight:700;font-size:17px;line-height:1.22;padding:10px 12px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.ad .vis .tag{position:absolute;top:12px;left:12px;background:rgba(0,83,48,.9);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.05em}
+.ad .body{padding:16px 18px 18px;font-size:14.5px}
+.ad .body h3{margin:0 0 6px;font-size:18px;color:var(--g)}
+.ad ol{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.ad ol li{margin:3px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;max-width:900px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--cream);color:var(--g);font-weight:700}
+.who{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff}
+.card h3{margin:0 0 8px;font-size:20px;color:var(--g)}
+.card ul{margin:0;padding-left:18px}.card li{margin:5px 0}
+.fix{columns:2;column-gap:28px;font-size:15px;color:var(--muted);padding-left:18px}
+.fix li{margin:0 0 10px;break-inside:avoid}.fix b{color:var(--ink)}
+.btn{display:inline-block;background:var(--g);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:6px}
+footer{padding:30px 0 60px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line)}
+@media (max-width:860px){.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);text-align:center}.ads{grid-template-columns:1fr}.who{grid-template-columns:1fr}.fix{columns:1}.brow{grid-template-columns:140px 1fr 36px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="top">Concept for Moom India · made by Dhruv Paleja · 5 Dec 2026</div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>72 Moom ads running in India.<br><span class="zero">0</span> in Hindi or Hinglish.</h1>
+    <p>Moom landed in India in November and every ad so far speaks English only. So I rebuilt your first mobile screen in Hinglish and wrote the ads to test against it.</p>
+  </div>
+
+  <div class="ba">
+    <div class="side">
+      <span class="label b">Before · in.moom.health, first visit</span>
+      <div class="phone"><img class="shot" src="before-iphone.png" alt="in.moom.health on an iPhone after 6 seconds"></div>
+      <p class="cap">Six seconds in, two pop-ups cover the hero, and the offer above them (15% off) differs from the one under them (20% off combos).</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="side">
+      <span class="label a">After · scroll inside the phone</span>
+      <div class="phone">
+        <div class="np">
+          <div class="bar">Hello India! Try any Moom for ₹49 · free shipping</div>
+          <div class="nav"><img src="https://in.moom.health/cdn/shop/files/logo-moom.svg?v=1787542593" alt="Moom"></div>
+          <div class="h">
+            <span class="pill">PCOS · periods · bloating</span>
+            <h2>Period kabhi time pe, kabhi nahi?</h2>
+            <p>Happy Hormones is made for menstrual regularity and PCOS support. Nutritionist-formulated, 100% vegan, halal. Ek glass, roz.</p>
+            <img class="prod" src="https://cdn.shopify.com/s/files/1/1033/7258/7376/files/PDP_Page1_HH-PF_IN_Shopify_261015_WM.webp?v=1790319919&width=700" alt="Happy Hormones">
+            <a class="cta" href="https://in.moom.health/products/trial-sachet" rel="nofollow">₹49 mein try karo →</a>
+            <a class="cta ghost" href="https://in.moom.health/pages/take-quiz" rel="nofollow">Mere liye kya sahi hai? Quiz lo</a>
+            <div class="small">Ek trial sachet, phir decide karo</div>
+          </div>
+          <div class="chips"><span class="chip">PCOS / PMOS</span><span class="chip">Period pain</span><span class="chip">Bloating</span><span class="chip">Sugar cravings</span><span class="chip">Sleep &amp; stress</span></div>
+          <div class="q"><b>1 in 5 women in India may have PCOS.</b><span>That number is why Moom started here. (From your own launch ad.)</span></div>
+          <div class="rev">★★★★★ “I suffer from PMOS, and Happy Hormones has been the only thing that has gotten my period regular naturally!”<br><b>Tulika C.</b></div>
+          <div class="chips" style="padding-bottom:16px"><a class="cta" style="width:100%" href="https://in.moom.health/collections/wellness-combos" rel="nofollow">Combos: 20% off + free gift</a></div>
+        </div>
+      </div>
+      <p class="cap">One language your buyer thinks in, one ₹49 first step, one offer, and no pop-up until she scrolls.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">What your 72 India ads talk about</h2>
+    <p class="sub">I read every active Meta ad from Moom Health India (Meta Ad Library, India, active on 5 Dec 2026; started 8 Nov to 3 Dec) and counted the themes.</p>
+    <div class="bars">
+      <div class="brow hot"><span>Healthy V</span><div class="track"><div class="fill" style="width:57%"></div></div><b>41</b></div>
+      <div class="brow hot"><span>Offers &amp; free gifts</span><div class="track"><div class="fill" style="width:57%"></div></div><b>41</b></div>
+      <div class="brow"><span>de/bloat</span><div class="track"><div class="fill" style="width:25%"></div></div><b>18</b></div>
+      <div class="brow"><span>Happy Hormones</span><div class="track"><div class="fill" style="width:19%"></div></div><b>14</b></div>
+      <div class="brow"><span>Trial sachet</span><div class="track"><div class="fill" style="width:19%"></div></div><b>14</b></div>
+      <div class="brow"><span>PCOS / PMOS</span><div class="track"><div class="fill" style="width:8%"></div></div><b>6</b></div>
+      <div class="brow zero"><span>Hindi or Hinglish</span><div class="track"><div class="fill" style="width:0"></div></div><b>0</b></div>
+      <div class="brow zero"><span>Quiz</span><div class="track"><div class="fill" style="width:0"></div></div><b>0</b></div>
+    </div>
+    <p class="note">Counts overlap (one ad can name several products). 27 of the ads on the page are video.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Three Hinglish UGC ads to test first</h2>
+    <p class="sub">15 seconds, phone-shot, one creator talking to camera, each matched to the concern. Every one lands on the ₹49 trial.</p>
+    <div class="ads">
+      <div class="ad">
+        <div class="vis" style="background-image:url('https://cdn.shopify.com/s/files/1/1033/7258/7376/files/PDP_Page1_HH-PF_IN_Shopify_261015_WM.webp?v=1790319919&width=700')"><span class="tag">AD 1 · PCOS</span><div class="hook">“PCOS hai? Ye 3 baatein mujhe kisi ne pehle nahi batayi.”</div></div>
+        <div class="body"><h3>The big sister</h3><ol><li>0–3s: creator with PCOS, direct to camera. Hook.</li><li>3–11s: three plain tips, then “and this is what I add every morning.” Happy Hormones into water.</li><li>11–15s: “₹49 ka trial hai. Link neeche.”</li></ol></div>
+      </div>
+      <div class="ad">
+        <div class="vis" style="background-image:url('https://cdn.shopify.com/s/files/1/1033/7258/7376/files/PDP_Page1_Debloat_IN_Shopify_261015_WM.webp?v=1791271034&width=700')"><span class="tag">AD 2 · DE/BLOAT</span><div class="hook">“Period se pehle jeans band nahi hoti? 60-minute test.”</div></div>
+        <div class="body"><h3>The jeans test</h3><ol><li>0–3s: jeans won't button. Timer starts on screen.</li><li>3–10s: one capsule, carry on with the day, timer ticking.</li><li>10–15s: your claim on screen, “bloating severity down 96% in under 60 minutes in our study.”</li></ol></div>
+      </div>
+      <div class="ad">
+        <div class="vis" style="background-image:url('https://cdn.shopify.com/s/files/1/1033/7258/7376/files/PDP_Page1_Metaboost_IN_Shopify_261015_WM.webp?v=1791271627&width=700')"><span class="tag">AD 3 · META/BOOST</span><div class="hook">“Chai ke saath 2 biscuit, aur 4 baje phir craving?”</div></div>
+        <div class="body"><h3>The 4 pm slump</h3><ol><li>0–3s: office desk, chai, biscuit tin. Hook.</li><li>3–11s: “Ye sugar spike hai.” meta/boost before the snack.</li><li>11–15s: “Cravings kam. ₹49 mein try karo.”</li></ol></div>
+      </div>
+    </div>
+    <p class="note">Frames are your own product photos, used to show placement. Real ads get shot by creators from our India roster. Health claims stay exactly as Moom already states them.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Week 1 test plan</h2>
+    <p class="sub">Same budget you run today, split so the language question gets answered in seven days.</p>
+    <table>
+      <tr><th>Test</th><th>Against</th><th>Read it on</th></tr>
+      <tr><td>Hinglish UGC (3 ads above)</td><td>Your best English ad per product</td><td>Cost per ₹49 trial, then trial to full-size rate</td></tr>
+      <tr><td>Ads to the Hinglish first screen</td><td>Ads to the current homepage</td><td>Landing page view to add-to-cart</td></tr>
+      <tr><td>“Quiz lo” ad for unsure buyers</td><td>Generic combo offer</td><td>Quiz completions and cost per lead</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap who">
+    <div>
+      <h2 class="sec">Who made this</h2>
+      <p class="sub" style="margin-bottom:14px">Dhruv Paleja, based in India. I've applied for your Senior Performance Ads Associate role. I run Meta and Google ads, edit short-form, and work with a pipeline of Indian UGC creators, so we can ship 10 Hinglish UGC ads a week, as a hire or as an agency.</p>
+      <a class="btn" href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app</a>
+    </div>
+    <div class="card">
+      <h3>Proof</h3>
+      <ul>
+        <li>Meta and Google ads, hands-on.</li>
+        <li>2 years editing short-form video: Premiere Pro, DaVinci Resolve, CapCut.</li>
+        <li>2 years of SEO and 5 years building web apps, including this page.</li>
+        <li>Can join immediately.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h3 style="margin:0 0 14px;font-size:20px;color:var(--g)">Also fixed on the way</h3>
+    <ul class="fix">
+      <li><b>One pop-up, later.</b> The welcome pop-up and the rewards box open together over the hero on a first mobile visit.</li>
+      <li><b>One offer up top.</b> The bar says 15% off with EXTRA15, the hero says flat 20% off combos.</li>
+      <li><b>A Google line for India.</b> The homepage shows up as “Moom Health IN” with no description, and has no main headline for search engines to read.</li>
+      <li><b>The quiz, used.</b> “Not sure? Take the quiz” is all over the site and in 0 ads.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>Unsolicited concept by Dhruv Paleja, not affiliated with Moom. Product photos and the Moom logo are Moom's own, loaded from moom.health, and used only to show the idea. Ad counts are from the public Meta Ad Library on 5 Dec 2026. The page uses DM Sans in place of Moom's licensed typeface. Moom is a trademark of its owner.</footer>
+</div>
+</body>
+</html>
